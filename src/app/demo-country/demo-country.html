@@ -1,0 +1,11 @@
+<div class="wrap-country">
+    <div class="container-country">
+        <select [(ngModel)]="countryId" (change)="onCountryChange($event)">
+            <option value="0">Select Country</option>
+            @for (item of countryList; track $index) {
+                <option value="{{item.id}}" id="{{item.id}}">{{item.name}}</option>
+            }
+        </select>
+
+    </div>
+</div>
